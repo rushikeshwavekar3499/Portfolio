@@ -126,6 +126,7 @@ const PROJECTS = [
     slug: 'iconiqa-hotel', name: 'ICONIQA Hotel', type: 'Hospitality', year: '2025',
     color: '#5b5fa8', cover: 'iconiqa-1', scale: '35,000 sq.ft. · 5-Star',
     credit: '© 2025, ICONIQA Hotels and Resorts by Royal Orchid Hotels',
+    exec: ['iconiqa-execution.html', 'See how it was built on site: drawings, BOQ & execution'],
     meta: { Office: 'Design Oltre Orizzonte', Client: 'Royal Orchid Hotels Ltd.', Location: 'Mumbai International Airport', Date: 'Sep 2024 — Oct 2025', Scope: 'Ground & First floor', Role: 'Project Manager' },
     lead: ['Managing Excellence on Site', 'At the ICONIQA 5-Star Hotel near Mumbai International Airport, I led the on-site execution of a luxury hospitality project — coordinating design efforts and resolving MEP challenges to maintain quality, while managing schedules, team coordination and material logistics for timely delivery.'],
     blocks: [

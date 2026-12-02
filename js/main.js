@@ -23,7 +23,7 @@
 
   /* ---------- header / footer ---------- */
   function header() {
-    const links = [['index.html', 'Index', 'home'], ['work.html', 'Work', 'work'], ['revit.html', 'BIM', 'revit'], ['about.html', 'About', 'about'], ['index.html#contact', 'Contact', 'contact']];
+    const links = [['index.html', 'Index', 'home'], ['work.html', 'Work', 'work'], ['revit.html', 'BIM', 'revit'],['about.html', 'About', 'about'], ['index.html#contact', 'Contact', 'contact']];
     const active = page === 'project' ? 'work' : page;
     const h = document.createElement('header');
     h.className = 'header';
@@ -487,7 +487,7 @@
       </section>
       <section class="p-open grid">
         <div class="p-open__text">
-          <div class="p-lead" data-reveal><h2>${p.lead[0]}</h2><p>${p.lead[1]}</p></div>
+          <div class="p-lead" data-reveal><h2>${p.lead[0]}</h2><p>${p.lead[1]}</p>${p.exec ? `<p style="margin-top:22rem"><a class="u" href="${p.exec[0]}">${p.exec[1]} →</a></p>` : ''}</div>
           <dl class="p-meta" data-reveal>${Object.entries(p.meta).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
         </div>
         <figure class="p-open__cover" data-lb="${p.cover}" style="--a:${ar(p.cover)}">${media(p.cover, { eager: true, alt: p.name })}</figure>
