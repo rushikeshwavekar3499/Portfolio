@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICONIQA Hotel: Site Execution — Rushikesh Wavekar</title>
+  <meta name="description" content="Site execution of the ICONIQA 5-star hotel public areas: GFC drawing sets, BOQ and area-by-area delivery.">
+  <script>try{var t=localStorage.getItem('rw-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .ix{padding:140rem var(--pad) 80rem}
+    .ix__lab{font:500 13rem/1.3 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 18rem}
+    .ix h1{font:500 64rem/1.02 var(--sans);letter-spacing:-.02em;margin:0 0 28rem;max-width:1050rem}
+    .ix__lead{font:400 21rem/1.5 var(--serif);max-width:780rem;margin:0 0 56rem}
+    .ix__stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:56rem}
+    .ix__stats div{padding:22rem 0}
+    .ix__stats b{display:block;font:500 40rem/1 var(--sans);margin-bottom:8rem}
+    .ix__stats span{font:400 14rem/1.4 var(--ui);color:var(--muted)}
+    .ix__flow{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--gap);margin-bottom:110rem;counter-reset:f}
+    .ix__flow li{list-style:none;border-top:1px solid var(--ink);padding-top:14rem;font:400 15rem/1.5 var(--ui);color:var(--muted)}
+    .ix__flow li b{display:block;color:var(--ink);font:500 16rem/1.3 var(--ui);margin-bottom:6rem}
+    .ix__flow li::before{counter-increment:f;content:counter(f,decimal-leading-zero);display:block;font:400 13rem var(--ui);color:var(--muted);margin-bottom:10rem}
+    .ix__flow{padding:0;margin-top:0}
+    .ix__s{margin-bottom:110rem}
+    .ix__h{display:grid;grid-template-columns:70rem 1fr 1.1fr;gap:var(--gap);align-items:start;border-top:1px solid var(--ink);padding-top:18rem;margin-bottom:28rem}
+    .ix__no{font:400 15rem var(--ui);color:var(--muted)}
+    .ix h2{font:500 32rem/1.1 var(--sans);margin:0 0 8rem}
+    .ix__meta{font:400 14rem/1.4 var(--ui);color:var(--muted);margin:0}
+    .ix__note{font:400 16rem/1.55 var(--ui);color:var(--muted);margin:0}
+    .ix h3{font:500 15rem/1.3 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:44rem 0 16rem}
+    .ix__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+    .ix__grid--2{grid-template-columns:1fr 1fr}
+    .ix__f{margin:0;cursor:zoom-in}
+    .ix__ph{background:#fff;aspect-ratio:7/5;display:flex;align-items:center;justify-content:center;padding:12rem;border:1px solid var(--line);overflow:hidden}
+    .ix__ph img{max-width:100%;max-height:100%;object-fit:contain;transition:transform .6s var(--ease)}
+    .ix__f:hover .ix__ph img{transform:scale(1.03)}
+    .ix__f figcaption{font:400 14rem/1.4 var(--ui);color:var(--muted);margin-top:10rem}
+    .ix__f figcaption b{color:var(--ink);font-weight:500}
+    [data-theme="dark"] .ix__ph{border-color:transparent}
+    .ix__tb{width:100%;border-collapse:collapse;font:400 15rem/1.4 var(--ui)}
+    .ix__tb th{font:500 12rem var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10rem 12rem 10rem 0;border-bottom:1px solid var(--ink)}
+    .ix__tb td{padding:13rem 12rem 13rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+    .ix__tb td.n,.ix__tb th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .ix__tb td:first-child{color:var(--muted);white-space:nowrap}
+    .ix__tb em{font-style:normal;color:var(--muted)}
+    .ix__small{font:400 13rem/1.5 var(--ui);color:var(--muted);margin:14rem 0 0}
+    .ix__built{font:500 12rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:36rem 0 14rem;display:flex;align-items:center;gap:14rem}
+    .ix__built::after{content:'';flex:1;height:1px;background:var(--line)}
+    .ix__pp{aspect-ratio:3/2;overflow:hidden;background:var(--line)}
+    .ix__pp img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+    .ix__f:hover .ix__pp img{transform:scale(1.03)}
+    .ix__box{position:fixed;inset:0;background:var(--overlay);z-index:200;display:none;align-items:center;justify-content:center;padding:30rem;cursor:zoom-out}
+    .ix__box.on{display:flex}
+    .ix__box img{max-width:100%;max-height:100%;background:#fff;box-shadow:0 10rem 40rem rgba(0,0,0,.15)}
+    @media (max-width:767px){.ix h1{font-size:38rem}.ix__stats{grid-template-columns:1fr 1fr}.ix__flow{grid-template-columns:1fr 1fr}.ix__h{grid-template-columns:1fr}.ix__no{display:none}.ix__grid,.ix__grid--2{grid-template-columns:1fr}.ix__tb{font-size:13rem}}
+  </style>
+</head>
+<body data-page="iconiqa">
+  <main id="ix"></main>
+  <div class="ix__box" id="ixbox"><img alt=""></div>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script>
+  (() => {
+    const A = 'assets/iconiqa-exec/';
+    const F = (k, t, c) => `<figure class="ix__f" data-src="${A}${k}.jpg"><div class="ix__ph"><img src="${A}${k}_s.jpg" alt="ICONIQA: ${t}" loading="lazy"></div><figcaption><b>${t}</b>${c ? ` · ${c}` : ''}</figcaption></figure>`;
+    const P = (k, t, wide) => `<figure class="ix__f ix__pf${wide ? ' ix__pf--w' : ''}" data-src="${A}ph_${k}.jpg"><div class="ix__pp"><img src="${A}ph_${k}_s.jpg" alt="ICONIQA: ${t}" loading="lazy"></div><figcaption><b>${t}</b></figcaption></figure>`;
+    const B = (items, two) => `<p class="ix__built">As built</p><div class="ix__grid${two ? ' ix__grid--2' : ''}">${items}</div>`;
+    const S = (no, title, meta, note, body) => `<section class="ix__s"><header class="ix__h"><div class="ix__no">${no}</div><div><h2>${title}</h2><p class="ix__meta">${meta}</p></div><p class="ix__note">${note}</p></header>${body}</section>`;
+    const boq = [
+      ['Relaxed café', 'Chevron laminate flooring', '66.33', '78.96', 'SQM'],
+      ['Relaxed café', 'Decorative wall panelling', '14.45', '46.71', 'SQM'],
+      ['Relaxed café', 'Teak purlin ceiling → fluted panel', '40.40', '36.77', 'SQM'],
+      ['All-day dining', 'Veneer panelling (entrance, dessert display)', '33.75', '173.82', 'SQM'],
+      ['All-day dining', 'Texture paint PT-103', '61.41', '99.93', 'SQM'],
+      ['Speciality restaurant', 'Veneer panelling → veneer + fluted & louvred panels', '84.25', '48.31 + 112.29', 'SQM'],
+      ['Outdoor', 'Decorative niche (FD-118)', '19.50', '10.60', 'SQM'],
+      ['Outdoor', 'Bar & satay counter (FD-115)', '1', 'Revised on site', 'NOS'],
+      ['PDR', 'Decorative panel WD-103', '32.05', '42.05', 'SQM'],
+      ['PDR', 'Graphic wallpaper, elevation D', '9.01', '10.40', 'SQM'],
+    ];
+    document.getElementById('ix').innerHTML = `<div class="ix">
+      <p class="ix__lab">ICONIQA Hotel · Mumbai Airport · Site execution</p>
+      <h1>From a 257-sheet drawing set to a finished 5-star hotel</h1>
+      <p class="ix__lead">Unlike my consultancy projects, ICONIQA was about building. I studied the complete GFC sets for the ground and first floor public areas, worked from the BOQ, measured and billed the work, and ran the site from drawing to handover.</p>
+      <div class="ix__stats">
+        <div><b>257</b><span>GFC sheets studied<br>158 ground floor + 99 first floor</span></div>
+        <div><b>~22,000</b><span>sq.ft. of public areas executed<br>GF ~13,000 + FF ~9,500</span></div>
+        <div><b>10+</b><span>areas executed<br>lobby, bar, banquet, dining, toilets</span></div>
+        <div><b>13</b><span>measurement sheets<br>for BOQ billing</span></div>
+      </div>
+      <ol class="ix__flow">
+        <li><b>Read the set</b>Indexes, layouts, RCPs and every elevation and detail, area by area.</li>
+        <li><b>Coordinate</b>Ceiling levels, lighting, MEP and loose furniture checked against site.</li>
+        <li><b>Execute</b>Civil, ceiling, panelling, joinery and finishes built to the details.</li>
+        <li><b>Revise on site</b>Where the drawing and the site disagreed, resolved and recorded.</li>
+        <li><b>Measure &amp; bill</b>Quantities measured against the BOQ for each area.</li>
+      </ol>
+      ${S('01', 'The drawing set', 'Designers Group (ID) · Impress (PMC) · Royal Orchid Hotels', 'Each floor came as a full set with its own index. The overall RCP and the furniture layout were the base for planning every trade on site.',
+        `<div class="ix__grid ix__grid--2">${F('rcp1', 'Ground floor RCP layout', 'ceiling levels, lighting and services')}${F('f4', 'First floor furniture layout', 'all-day dining, café, speciality restaurant, outdoor')}</div>
+         <div class="ix__grid ix__grid--2" style="margin-top:var(--gap)">${F('g10', 'Ground floor index', 'entrance lobby series')}${F('f3', 'First floor index', 'drawing list by area')}</div>`)}
+      ${S('02', 'Ground floor', 'Entrance lobby · Aviator bar · Pre-function · Banquet · Corridor', 'The arrival sequence of the hotel. Each area had its own RCP, elevations and joinery details that had to be built and aligned to each other.',
+        `<h3>Aviator bar</h3><div class="ix__grid">${F('g33', 'Bar: furniture & furnishing layout')}${F('g36', 'Bar: elevations')}${F('fd1', 'FD-102 Arched display & back unit', 'ladder, fluted glass, mouldings')}</div>
+         ${B(P('ua', 'Aviator bar: the arched back unit (FD-102) as built') + P('av1', 'Aviator bar from the lobby') + P('av2', 'Aviator: seating and counter'))}
+         <h3>Scarletta lounge</h3><div class="ix__grid ix__grid--2">${P('sc1', 'Scarletta lounge: wall niches & panelling')}${P('sc2', 'Scarletta lounge: seating')}</div>
+         <h3>Lobby, pre-function &amp; banquet</h3><div class="ix__grid">${F('g13', 'Entrance lobby RCP', 'cove light details')}${F('g18', 'Reception back unit', 'elevations & details')}${F('g72', 'Pre-function RCP')}${F('g85', 'Banquet hall layout')}${F('g94', 'Banquet corridor', 'elevations & finishes')}</div>`)}
+      ${S('03', 'First floor', 'All-day dining · Relaxed café · Speciality restaurant · Outdoor', 'A full F&amp;B floor: counters, buffet, deli and dessert units, the arched display, the outdoor bar and grill counters.',
+        `<div class="ix__grid">${F('f6', 'First floor RCP & electrical')}${F('f11', 'Relaxed café elevations')}${F('f17', 'Deli counter details')}${F('f20', 'Buffet counter details')}${F('f26', 'Arched display unit')}${F('f28', 'Outdoor bar counter')}</div>
+         ${B(P('kd1', 'Kadak: entrance with veneer panelling') + P('kd2', 'Kadak: dessert island counter') + P('uk', 'Kadak: dining') + P('kd4', 'Outdoor: counter under the pergola') + P('kd5', 'Outdoor dining deck'))}`)}
+      ${S('04', 'BOQ to site', 'First floor public areas · billing', 'I read each BOQ item against its drawing, then measured what was actually built. Changes made on site show up as the difference between the BOQ and the executed quantity.',
+        `<table class="ix__tb"><thead><tr><th>Area</th><th>Item</th><th class="n">BOQ</th><th class="n">Executed</th><th class="n">Unit</th></tr></thead><tbody>
+          ${boq.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n"><em>${r[4]}</em></td></tr>`).join('')}
+        </tbody></table>
+        <p class="ix__small">From the first floor billing BOQ. Measurement sheets were kept for the corridors, lift lobby, meeting rooms, PDRs and public toilets.</p>
+        <div class="ix__grid" style="margin-top:40rem">${F('f72', 'Lighting specification sheet', 'make, size and quantity per area')}</div>`)}
+      ${S('05', 'Staff cafeteria', 'Design Oltre Orizzonte · design, BOQ &amp; execution', 'A complete package from our own office: furniture plan and 3D concept, a billed scope of civil, ceiling, panelling, buffet joinery and furniture, executed on site.',
+        `<h3>Design</h3><div class="ix__grid ix__grid--2">${F('cf_plan', 'Furniture plan', 'buffet, tea/coffee, dish wash, seating zones')}${F('cf_r1', '3D concept', 'linear timber ceiling, red & yellow seating')}</div>
+         <div class="ix__grid ix__grid--2" style="margin-top:var(--gap)">${F('cf_r2', 'Concept: buffet counter view')}${F('cf_r3', 'Concept: lounge corner with swing & bean bags')}</div>
+         ${B(P('cf_ph1', 'Cafeteria as built: towards the buffet counter') + P('cf_ph2', 'Cafeteria as built: seating hall'), true)}
+         <h3>Scope from the bill</h3>
+         <table class="ix__tb"><thead><tr><th>Trade</th><th>Item</th><th class="n">Qty</th><th class="n">Unit</th></tr></thead><tbody>
+          ${[['Civil', 'Vitrified floor tiles 2×4, laid tile-on-tile', '155', 'SQM'], ['Ceiling', 'Linear PVC ceiling with light cut-outs', '110', 'SQM'], ['Ceiling', 'Gypsum ceiling around buffet', '32', 'SQM'], ['Finishes', 'POP punning on walls', '154.82', 'SQM'], ['Carpentry', 'MDF panelling MR-1', '45', 'SQM'], ['Carpentry', 'Wallpaper panelling', '150', 'SQM'], ['Carpentry', 'Fluted MDF panelling, painted', '20', 'SQM'], ['Joinery', 'L-shaped buffet counter, induction & plate space', '25', 'SQM'], ['Joinery', 'Granite counter top', '30', 'SQM'], ['Doors', 'Double-leaf entry door, pot-wash door, AC trap doors', '3 + 6', 'NO / SQ'], ['Lighting', 'LED pendants / spot lights with power & data points', '11 / 21', 'NOS'], ['Furniture', 'Tables (4- & 6-seater), 35 chairs, 10 bar stools, 32 bench seats, swing, bean bags', '—', 'SET']].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td><td class="n"><em>${r[3]}</em></td></tr>`).join('')}
+         </tbody></table>
+         <p class="ix__small">Quantities from the final bill; work completed 100%. Commercial figures not shown.</p>`)}
+      <p class="ix__small" style="margin:0 0 18rem">Cafeteria design, renders &amp; site photos © Design Oltre Orizzonte. Photographs © ICONIQA Hotels &amp; Resorts by Royal Orchid Hotels (iconiqa.com). Drawings © Designers Group, shown for portfolio purposes.</p>
+      <p class="ix__note"><a class="u" href="project.html?p=iconiqa-hotel">View the finished ICONIQA project →</a></p>
+    </div>`;
+    const box = document.getElementById('ixbox'), img = box.querySelector('img');
+    document.getElementById('ix').addEventListener('click', e => { const f = e.target.closest('.ix__f'); if (!f) return; img.src = f.dataset.src; box.classList.add('on'); });
+    box.addEventListener('click', () => { box.classList.remove('on'); img.removeAttribute('src'); });
+    addEventListener('keydown', e => { if (e.key === 'Escape') box.click(); });
+  })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
