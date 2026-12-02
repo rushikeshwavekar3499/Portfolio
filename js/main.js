@@ -487,7 +487,7 @@
       </section>
       <section class="p-open grid">
         <div class="p-open__text">
-          <div class="p-lead" data-reveal><h2>${p.lead[0]}</h2><p>${p.lead[1]}</p>${p.exec ? `<p style="margin-top:22rem"><a class="u" href="${p.exec[0]}">${p.exec[1]} →</a></p>` : ''}</div>
+          <div class="p-lead" data-reveal><h2>${p.lead[0]}</h2><p>${p.lead[1]}</p>${p.exec ? `<p style="margin-top:26rem"><a href="${p.exec[0]}" style="display:inline-flex;align-items:center;gap:10rem;padding:14rem 22rem;border:1px solid currentColor;border-radius:999rem;font:600 15rem/1.2 var(--ui);color:inherit;text-decoration:none;letter-spacing:.01em">${p.exec[1]} <span aria-hidden="true">→</span></a></p>` : ''}</div>
           <dl class="p-meta" data-reveal>${Object.entries(p.meta).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
         </div>
         <figure class="p-open__cover" data-lb="${p.cover}" style="--a:${ar(p.cover)}">${media(p.cover, { eager: true, alt: p.name })}</figure>
