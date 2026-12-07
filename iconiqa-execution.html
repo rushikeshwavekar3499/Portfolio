@@ -53,6 +53,12 @@
     .ix__pp{aspect-ratio:3/2;overflow:hidden;background:var(--line)}
     .ix__pp img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
     .ix__f:hover .ix__pp img{transform:scale(1.03)}
+    .ix__pp--t{aspect-ratio:4/5}
+    .ix__grid--t{grid-template-columns:1fr 1fr 1fr 1.6fr;align-items:end}
+    .ix__case{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);padding:0;margin:0 0 28rem}
+    .ix__case li{list-style:none;border-top:1px solid var(--line);padding-top:12rem;font:400 15rem/1.5 var(--ui);color:var(--muted)}
+    .ix__case b{display:block;color:var(--ink);font-weight:500;margin-bottom:4rem}
+    @media (max-width:767px){.ix__case,.ix__grid--t{grid-template-columns:1fr 1fr}}
     .ix__box{position:fixed;inset:0;background:var(--overlay);z-index:200;display:none;align-items:center;justify-content:center;padding:30rem;cursor:zoom-out}
     .ix__box.on{display:flex}
     .ix__box img{max-width:100%;max-height:100%;background:#fff;box-shadow:0 10rem 40rem rgba(0,0,0,.15)}
@@ -69,6 +75,7 @@
     const A = 'assets/iconiqa-exec/';
     const F = (k, t, c) => `<figure class="ix__f" data-src="${A}${k}.jpg"><div class="ix__ph"><img src="${A}${k}_s.jpg" alt="ICONIQA: ${t}" loading="lazy"></div><figcaption><b>${t}</b>${c ? ` · ${c}` : ''}</figcaption></figure>`;
     const P = (k, t, wide) => `<figure class="ix__f ix__pf${wide ? ' ix__pf--w' : ''}" data-src="${A}ph_${k}.jpg"><div class="ix__pp"><img src="${A}ph_${k}_s.jpg" alt="ICONIQA: ${t}" loading="lazy"></div><figcaption><b>${t}</b></figcaption></figure>`;
+    const T = (k, t, land) => `<figure class="ix__f" data-src="${A}ph_${k}.jpg"><div class="ix__pp${land ? '' : ' ix__pp--t'}"><img src="${A}ph_${k}_s.jpg" alt="ICONIQA site: ${t}" loading="lazy"></div><figcaption><b>${t}</b></figcaption></figure>`;
     const B = (items, two) => `<p class="ix__built">As built</p><div class="ix__grid${two ? ' ix__grid--2' : ''}">${items}</div>`;
     const S = (no, title, meta, note, body) => `<section class="ix__s"><header class="ix__h"><div class="ix__no">${no}</div><div><h2>${title}</h2><p class="ix__meta">${meta}</p></div><p class="ix__note">${note}</p></header>${body}</section>`;
     const boq = [
@@ -117,7 +124,22 @@
         </tbody></table>
         <p class="ix__small">From the first floor billing BOQ. Measurement sheets were kept for the corridors, lift lobby, meeting rooms, PDRs and public toilets.</p>
         <div class="ix__grid" style="margin-top:40rem">${F('f72', 'Lighting specification sheet', 'make, size and quantity per area')}</div>`)}
-      ${S('05', 'Staff cafeteria', 'Design Oltre Orizzonte · design, BOQ &amp; execution', 'A complete package from our own office: furniture plan and 3D concept, a billed scope of civil, ceiling, panelling, buffet joinery and furniture, executed on site.',
+      ${S('05', 'On site: drawing vs reality', 'Existing services · site revisions · worker briefings', 'This was not a blank slate. The building came with its ducts, sprinkler lines and cable trays already in place, so every ceiling and wall had to be fitted around them. I photographed each problem on my phone, sketched the fix over the photo and briefed the workers from it.',
+        `<h3>Case: reception false ceiling vs the sprinkler line</h3>
+         <ol class="ix__case">
+           <li><b>Drawing</b>Ceiling offset ~1200 mm from the wall, ~6″ drop.</li>
+           <li><b>Site</b>An existing sprinkler line ran right through that offset.</li>
+           <li><b>Revision</b>Offset moved to ~1800 mm, repeated on all sides so the ceiling stays symmetrical; drop deepened to ~8″ so the ceiling clears the pipe.</li>
+           <li><b>Coordination</b>A runner added to the GI framing of the POP ceiling, so the HVAC team dropped every AC vent onto it and the grilles finish in one straight line.</li>
+         </ol>
+         <div class="ix__grid ix__grid--t">${T('st3', 'Existing sprinkler, duct and cables in the ceiling zone')}${T('st10', 'Ceiling zone marked on site')}${T('st8', 'Vent position shifted onto the runner')}${T('st17', 'GI framing with the runner in place', 1)}</div>
+         <div class="ix__grid" style="margin-top:var(--gap);grid-template-columns:2.2fr 1fr;align-items:end">${F('g13', 'Entrance lobby RCP (drawing)')}${T('st138', 'Finished: AC grilles in one line')}</div>
+         <h3>Marked up for the workers</h3>
+         <div class="ix__grid">${T('st41', 'Wall layout & dimensions on site')}${T('st71', 'Spans checked against the drawing')}${T('st81', 'Measured openings: 2088 / 2326 mm')}${T('st92', 'Recess sketched over the wall photo')}${T('stnote', 'Drawing vs site, marked for the team')}${T('st111', 'Mock-up of the red glass-block counter')}</div>
+         <h3>Bar back unit: from mark-up to finish</h3>
+         <div class="ix__grid" style="grid-template-columns:1.5fr 1fr 1.5fr;align-items:end">${T('st109', 'Bay widths set out: 1400 / 1385 / 920 / 1400', 1)}${T('st126', 'Arched display height checked: 3965 mm')}${T('st129', 'Finished bar counter, 25′-10″', 1)}</div>
+         <p class="ix__small">Revision figures are approximate. Site photos and sketches © Rushikesh Wavekar.</p>`)}
+      ${S('06', 'Staff cafeteria', 'Design Oltre Orizzonte · design, BOQ &amp; execution', 'A complete package from our own office: furniture plan and 3D concept, a billed scope of civil, ceiling, panelling, buffet joinery and furniture, executed on site.',
         `<h3>Design</h3><div class="ix__grid ix__grid--2">${F('cf_plan', 'Furniture plan', 'buffet, tea/coffee, dish wash, seating zones')}${F('cf_r1', '3D concept', 'linear timber ceiling, red & yellow seating')}</div>
          <div class="ix__grid ix__grid--2" style="margin-top:var(--gap)">${F('cf_r2', 'Concept: buffet counter view')}${F('cf_r3', 'Concept: lounge corner with swing & bean bags')}</div>
          ${B(P('cf_ph1', 'Cafeteria as built: towards the buffet counter') + P('cf_ph2', 'Cafeteria as built: seating hall'), true)}
